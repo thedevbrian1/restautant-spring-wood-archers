@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kitamu restaurant</title>
+    <style>
+      body {
+        max-width: 1000px;
+        margin-inline: auto;
+        padding-block: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="/">Home</a>
+      <a href="#about">About</a>
+      <a href="#dishes">Dishes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <h1>Kitamu restaurant</h1>
+    <p>
+      Kitamu restaurant is a Swahili restaurant that was opened in the 1900s. It
+      is located in Nairobi CBD. We pride ourselves in preparing the best
+      Swahili dishes and holding high hygiene standards.
+    </p>
+    <img
+      src="https://eatout.co.ke/wp-content/uploads/2023/02/313741716_826791331779625_539329382920328815_n.jpeg"
+      alt="An image of a restaurant"
+      height="500px"
+    />
+
+    <div id="dishes">
+      <h2>Our Dishes</h2>
+      <p>We offer a variety of dishes including:</p>
+      <table>
+        <caption>
+          A list of dishes
+        </caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Image</th>
+            <th>Price (Ksh)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pilau</td>
+            <td>
+              <img
+                src="https://toasterding.com/wp-content/uploads/2024/04/pilau-500x500.webp"
+                alt="An image of a plate of pilau"
+                height="100px"
+              />
+            </td>
+            <td>2000</td>
+          </tr>
+
+          <tr>
+            <td>Biriani</td>
+            <td>
+              <img
+                src="https://i.ytimg.com/vi/LQkHU6zakYI/sddefault.jpg"
+                alt="An image of a plate of biriani"
+                height="100px"
+              />
+            </td>
+            <td>1500</td>
+          </tr>
+
+          <tr>
+            <td>Mahamri</td>
+            <td>
+              <img
+                src="https://i.ytimg.com/vi/IwKwztK8Yow/maxresdefault.jpg"
+                alt="An image of mahamri"
+                height="100px"
+              />
+            </td>
+            <td>100</td>
+          </tr>
+
+          <tr>
+            <td>Bhajia</td>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC2vpWaWGXFOOlAAAa4__kvHASW3fsaLguJQ&s"
+                alt="An image of a plate of bhajia"
+                height="100px"
+              />
+            </td>
+            <td>250</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="about">
+      <h2>About Kitamu</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores,
+        porro sunt. Quaerat accusamus assumenda corporis quas rem, fuga vitae
+        necessitatibus sed in tenetur illum molestias quibusdam, alias atque
+        nam! Ullam aspernatur quia aut exercitationem sequi ratione at minima
+        omnis nulla.Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Asperiores, porro sunt. Quaerat accusamus assumenda corporis quas rem,
+        fuga vitae necessitatibus sed in tenetur illum molestias quibusdam,
+        alias atque nam! Ullam aspernatur quia aut exercitationem sequi ratione
+        at minima omnis nulla.Lorem ipsum dolor sit amet consectetur adipisicing
+        elit. Asperiores, porro sunt. Quaerat accusamus assumenda corporis quas
+        rem, fuga vitae necessitatibus sed in tenetur illum molestias quibusdam,
+        alias atque nam! Ullam aspernatur quia aut exercitationem sequi ratione
+        at minima omnis nulla.
+      </p>
+
+      <form method="post">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" />
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" />
+        </div>
+
+        <div>
+          <label for="phone">Phone</label>
+          <input type="text" name="phone" id="phone" />
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea name="message" id="message"></textarea>
+        </div>
+
+        <button>Send message</button>
+      </form>
+    </div>
+
+    <footer>
+      <div id="contact">
+        <h2>Reach us via</h2>
+
+        <h3>Phone</h3>
+        <a href="tel:+254710162152">+254710162152</a>
+
+        <h3>Email</h3>
+        <a href="mailto:hello@brianmwangi.co.ke">hello@brianmwangi.co.ke</a>
+
+        <h3>Social media</h3>
+        <!-- Use rel="noopener noreferrer" to protect your website from reverse attacks -->
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="instagram.svg" alt="Instagram icon" width="30px" />
+        </a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer">
+          <img src="x.svg" alt="X icon" width="30px" />
+        </a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">
+          <img src="tiktok.svg" alt="TikTok icon" width="30px" />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
